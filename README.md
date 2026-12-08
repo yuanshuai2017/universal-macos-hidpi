@@ -1,8 +1,8 @@
 # Universal macOS One-Key HiDPI (`universal-hidpi.sh`)
 
-通用 macOS / 黑苹果一键原生 Retina HiDPI 配置脚本，解锁「系统设置 → 显示器」中的**原生苹果缩放方块**（较大字体 … 默认 … 更多空间），而不仅仅是一长串文字分辨率列表。
+通用 macOS / 黑苹果一键原生 Retina HiDPI 配置脚本，解锁「系统设置 → 显示器」中的**原生苹果缩放方块**（较大字体 … 默认 … 更多空间）。
 
-A universal one-key macOS / Hackintosh HiDPI configurator that unlocks the native Apple Retina visual scale tiles (**Larger Text … Default … More Space**) in System Settings > Displays across laptops and multi-monitor desktops.
+A universal one-key macOS / Hackintosh HiDPI configurator that unlocks the native Apple Retina visual scale tiles (**Larger Text … Default … More Space**) in System Settings.
 
 ---
 
@@ -17,7 +17,7 @@ A universal one-key macOS / Hackintosh HiDPI configurator that unlocks the nativ
 
 ## 核心特性 / Features
 
-- **原生苹果 Retina 缩放方块（Chiclet UI）**：严格对齐 macOS `MonitorPanel` (`MPDisplay::bucketizeDisplayModes`) 的分桶规则，支持 **1080p (13"–32")、2K (2560×1440)、4K (3840×2160)、5K、16:10、21:9 带鱼屏、3:2** 等屏幕直接显示原生缩放图标（例如 1080p 自动采用 `1920×1080 / 1706×960 / 1440×810 / 1152×648` 4 档 2× 分桶，避开 3 档陷阱）。
+- **原生苹果 Retina 缩放方块（Chiclet UI）**：严格对齐 macOS `MonitorPanel` (`MPDisplay::bucketizeDisplayModes`) 规则，支持 **1080p (13"–32")、2K (2560×1440)、4K (3840×2160)、5K、16:10、21:9 带鱼屏、3:2** 等屏幕直接显示原生缩放图标。
 - **单屏 / 多屏精准控制**：支持 `all`、单屏编号（如 `0`）、多屏编号（如 `0,2`），以及 `internal` / `external`，台式机多屏可只改其中一块或几块。
 - **自动修复 HDMI-TV / YCbCr 模糊问题**：自动识别带 CTA-861 TV 标记的 EDID 并修补为纯 RGB 4:4:4（同时保留原有高刷 DTD，如 75Hz / 120Hz）；如果显示器依赖 HDMI 音频，可加 `--no-edid-patch` 跳过 EDID 修改。
 - **安全备份与一键还原**：覆盖已有第三方 Display Override 前自动备份至 `/Library/Application Support/universal-hidpi/backups/`；`--off` 可精准移除单屏或一键全部还原。
